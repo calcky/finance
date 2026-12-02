@@ -11,28 +11,28 @@
 
 | 专题 | 同步状态 | 快照获取 | 状态变更 |
 |---|---|---|---|
-| [GDP 历史数据](gdp.md) | 通过 | 2026-10-09<br>02:11:13 | 2026-10-09<br>02:26:02 |
-| [中国人口、生育与家庭](population.md) | 通过 | 2026-11-01<br>03:19:40 | 2026-11-01<br>03:19:47 |
-| [上海人口与生育](shanghai-population.md) | 失败，保留快照 | 2026-10-02<br>15:21:38 | 2026-10-09<br>02:26:02 |
-| [中国与上海房价](housing-prices.md) | 通过 | 2026-11-01<br>03:19:41 | 2026-11-01<br>03:19:47 |
+| [GDP 历史数据](gdp.md) | 通过 | 2026-12-02<br>17:28:04 | 2026-12-02<br>19:41:56 |
+| [中国人口、生育与家庭](population.md) | 通过 | 2026-12-02<br>19:41:49 | 2026-12-02<br>19:41:56 |
+| [上海人口与生育](shanghai-population.md) | 失败，保留快照 | 2026-10-02<br>15:21:38 | 2026-12-02<br>19:41:56 |
+| [中国与上海房价](housing-prices.md) | 通过 | 2026-12-02<br>19:41:49 | 2026-12-02<br>19:41:56 |
 | [中国住宅资产总值：研究估算](housing-wealth.md) | 失败，保留快照 | 2026-10-02<br>15:21:39 | 2026-11-01<br>03:19:47 |
-| [房地产：销售、资金与建设](property.md) | 通过 | 2026-11-01<br>03:19:42 | 2026-11-01<br>03:19:47 |
+| [房地产：销售、资金与建设](property.md) | 通过 | 2026-12-02<br>19:41:50 | 2026-12-02<br>19:41:56 |
 | [社融与信贷结构](credit-structure.md) | 失败，保留快照 | 2026-10-02<br>13:43:15 | 2026-11-01<br>03:19:47 |
-| [中国季度 GDP](quarterly-gdp.md) | 通过 | 2026-11-01<br>03:19:42 | 2026-11-01<br>03:19:47 |
-| [物价与通胀](prices.md) | 通过 | 2026-11-01<br>03:19:42 | 2026-11-01<br>03:19:47 |
+| [中国季度 GDP](quarterly-gdp.md) | 通过 | 2026-12-02<br>19:41:50 | 2026-12-02<br>19:41:56 |
+| [物价与通胀](prices.md) | 通过 | 2026-12-02<br>19:41:51 | 2026-12-02<br>19:41:56 |
 | [货币与社会融资](money-credit.md) | 失败，保留快照 | 2026-10-10<br>01:58:29 | 2026-11-01<br>03:19:47 |
-| [利率与融资成本](rates.md) | 通过 | 2026-11-01<br>03:19:42 | 2026-11-01<br>03:19:47 |
-| [景气、生产、消费与投资](activity.md) | 通过 | 2026-11-01<br>03:19:43 | 2026-11-01<br>03:19:47 |
-| [就业与居民收入](employment-income.md) | 通过 | 2026-11-01<br>03:19:43 | 2026-11-01<br>03:19:47 |
-| [进出口与人民币汇率](trade-fx.md) | 通过 | 2026-11-01<br>03:19:43 | 2026-11-01<br>03:19:47 |
-| [财政政策与政府债务](fiscal.md) | 失败，保留快照 | 2026-10-02<br>15:57:34 | 2026-11-01<br>03:19:47 |
-| [美联储与美国利率](us-rates.md) | 通过 | 2026-11-01<br>03:19:45 | 2026-11-01<br>03:19:47 |
+| [利率与融资成本](rates.md) | 失败，保留快照 | 2026-11-01<br>03:19:42 | 2026-12-02<br>19:41:56 |
+| [景气、生产、消费与投资](activity.md) | 通过 | 2026-12-02<br>19:41:51 | 2026-12-02<br>19:41:56 |
+| [就业与居民收入](employment-income.md) | 通过 | 2026-12-02<br>19:41:51 | 2026-12-02<br>19:41:56 |
+| [进出口与人民币汇率](trade-fx.md) | 通过 | 2026-12-02<br>19:41:51 | 2026-12-02<br>19:41:56 |
+| [财政政策与政府债务](fiscal.md) | 失败，保留快照 | 2026-10-02<br>15:57:34 | 2026-12-02<br>19:41:56 |
+| [美联储与美国利率](us-rates.md) | 通过 | 2026-12-02<br>19:41:54 | 2026-12-02<br>19:41:56 |
 
 ## 未解决的同步失败
 
 ### 上海人口与生育
 
-<pre>macro_shanghai: URLError: &lt;urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010)&gt; [source: https://wsjkw.sh.gov.cn/tjsj2/index.html]</pre>
+<pre>macro_shanghai: URLError: &lt;urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)&gt; [source: https://wsjkw.sh.gov.cn/tjsj2/index.html]</pre>
 
 ### 中国住宅资产总值：研究估算
 
@@ -46,9 +46,13 @@
 
 <pre>macro_money_history: HTTPError: HTTP Error 404: Not Found [source: https://www.pbc.gov.cn/eportal/fileDir/defaultCurSite/resource/cms/2015/07/1999-S3c.htm]</pre>
 
+### 利率与融资成本
+
+<pre>macro_repo_history: ValueError: PBC requested window incomplete: 1 failed announcements; consult progress metadata</pre>
+
 ### 财政政策与政府债务
 
-<pre>macro_fiscal: RuntimeError: Fiscal source unavailable: https://gks.mof.gov.cn/tongjishuju/index_5.htm &lt;- HTTPError: HTTP Error 502: Bad Gateway [source: https://gks.mof.gov.cn/tongjishuju/index_5.htm]</pre>
+<pre>macro_fiscal: RuntimeError: Fiscal source unavailable: https://yss.mof.gov.cn/zhuantilanmu/dfzgl/sjtj/202501/t20250124_3955049.htm &lt;- HTTPError: HTTP Error 502: Bad Gateway [source: https://yss.mof.gov.cn/zhuantilanmu/dfzgl/sjtj/202501/t20250124_3955049.htm]</pre>
 
 
 各专题独立更新；同一专题必须完成全部来源与数据校验后才替换 CSV、元数据和图表。共享来源失败时，依赖它的多个专题都会保留原快照。部分成功不会让整次运行显示成功。

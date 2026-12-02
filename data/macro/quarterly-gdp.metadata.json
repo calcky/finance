@@ -910,8 +910,8 @@
       "requested_window_complete": true
     }
   },
-  "history_checked_at": "2026-11-01T03:19:42+00:00",
-  "retrieved_at": "2026-11-01T03:19:42+00:00",
+  "history_checked_at": "2026-12-02T19:41:50+00:00",
+  "retrieved_at": "2026-12-02T19:41:50+00:00",
   "schema_version": 2,
   "series": {
     "gdp_primary_q_nominal": {

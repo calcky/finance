@@ -5,7 +5,7 @@
 
 货物贸易以单月美元金额展示，汇率单独使用日度人民币中间价。金额变化包含数量和价格因素，中间价不是市场即期成交价。顺差和汇率之间还隔着资本流动、利差、预期与政策等条件。
 
-本页快照获取时间：**2026-11-01T03:19:43+00:00**。这是获取时间，不是所有数据的发布日期。每日检查上游；最新统计期以每个指标为准。
+本页快照获取时间：**2026-12-02T19:41:51+00:00**。这是获取时间，不是所有数据的发布日期。每日检查上游；最新统计期以每个指标为准。
 
 [CSV 下载](https://raw.githubusercontent.com/calcky/finance/main/data/macro/trade-fx.csv) · [来源与采集参数](https://github.com/calcky/finance/blob/main/data/macro/trade-fx.metadata.json) · [最近同步状态](https://github.com/calcky/finance/actions/workflows/update-gdp.yml)
 
@@ -19,10 +19,10 @@
 
 | 指标 | 最新期间 | 数值 | 单位 | 本项目起点 | 观测数 | 来源 |
 |---|---|---:|---|---|---:|---|
-| 当月出口 | 2026-09 | 4,471.8426 | 亿美元 | 1995-01 | 377 | [国家统计局（海关统计）](https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData) |
-| 当月进口 | 2026-09 | 3,136.52171 | 亿美元 | 1995-01 | 373 | [国家统计局（海关统计）](https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData) |
-| 当月货物贸易差额 | 2026-09 | 1,335.32089 | 亿美元 | 1998-01 | 345 | [国家统计局（海关统计）](https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData) |
-| 美元兑人民币中间价 | 2026-10-30 | 6.7138 | 人民币/美元 | 2006-01-04 | 5060 | [中国货币网](https://www.chinamoney.com.cn/chinese/bkccpr/) |
+| 当月出口 | 2026-10 | 4,123.30273 | 亿美元 | 1995-01 | 378 | [国家统计局（海关统计）](https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData) |
+| 当月进口 | 2026-10 | 3,070.53049 | 亿美元 | 1995-01 | 374 | [国家统计局（海关统计）](https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData) |
+| 当月货物贸易差额 | 2026-10 | 1,052.77223 | 亿美元 | 1998-01 | 346 | [国家统计局（海关统计）](https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData) |
+| 美元兑人民币中间价 | 2026-12-02 | 6.7079 | 人民币/美元 | 2006-01-04 | 5083 | [中国货币网](https://www.chinamoney.com.cn/chinese/bkccpr/) |
 
 起点表示本项目当前覆盖范围，不代表该指标从此时才开始发布。旧定义序列的最后一期也不代表来源停止更新。各来源可能存在发布或入库滞后；空白不补零、不插值。发布日期未知的观测在 CSV 中留空。
 
@@ -37,6 +37,7 @@
 <details class="macro-details">
 <summary>货物出口与进口：当月美元金额：展开完整数据表（亿美元）</summary>
 <div class="macro-table-wrap"><table><thead><tr><th>期间</th><th>当月出口</th><th>当月进口</th></tr></thead><tbody>
+<tr id="macro-trade-2026-10" tabindex="-1"><td>2026-10</td><td>4,123.30273</td><td>3,070.53049</td></tr>
 <tr id="macro-trade-2026-09" tabindex="-1"><td>2026-09</td><td>4,471.8426</td><td>3,136.52171</td></tr>
 <tr id="macro-trade-2026-08" tabindex="-1"><td>2026-08</td><td>4,014.40957</td><td>2,823.55763</td></tr>
 <tr id="macro-trade-2026-07" tabindex="-1"><td>2026-07</td><td>3,978.51708</td><td>2,855.14272</td></tr>
@@ -429,6 +430,7 @@
 <details class="macro-details">
 <summary>当月货物贸易差额：展开完整数据表（亿美元）</summary>
 <div class="macro-table-wrap"><table><thead><tr><th>期间</th><th>当月货物贸易差额</th></tr></thead><tbody>
+<tr id="macro-trade-balance-2026-10" tabindex="-1"><td>2026-10</td><td>1,052.77223</td></tr>
 <tr id="macro-trade-balance-2026-09" tabindex="-1"><td>2026-09</td><td>1,335.32089</td></tr>
 <tr id="macro-trade-balance-2026-08" tabindex="-1"><td>2026-08</td><td>1,190.85194</td></tr>
 <tr id="macro-trade-balance-2026-07" tabindex="-1"><td>2026-07</td><td>1,123.37436</td></tr>
@@ -785,6 +787,39 @@
 <details class="macro-details">
 <summary>USD/CNY 人民币中间价：展开完整数据表（人民币/美元）</summary>
 <div class="macro-table-wrap"><table><thead><tr><th>期间</th><th>美元兑人民币中间价</th></tr></thead><tbody>
+<tr id="macro-exchange-midpoint-2026-12-02" tabindex="-1"><td>2026-12-02</td><td>6.7079</td></tr>
+<tr id="macro-exchange-midpoint-2026-12-01" tabindex="-1"><td>2026-12-01</td><td>6.7069</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-30" tabindex="-1"><td>2026-11-30</td><td>6.708</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-29" tabindex="-1"><td>2026-11-29</td><td>缺失</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-28" tabindex="-1"><td>2026-11-28</td><td>缺失</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-27" tabindex="-1"><td>2026-11-27</td><td>6.7075</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-26" tabindex="-1"><td>2026-11-26</td><td>6.7096</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-25" tabindex="-1"><td>2026-11-25</td><td>6.7088</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-24" tabindex="-1"><td>2026-11-24</td><td>6.7111</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-23" tabindex="-1"><td>2026-11-23</td><td>6.712</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-22" tabindex="-1"><td>2026-11-22</td><td>缺失</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-21" tabindex="-1"><td>2026-11-21</td><td>缺失</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-20" tabindex="-1"><td>2026-11-20</td><td>6.7131</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-19" tabindex="-1"><td>2026-11-19</td><td>6.7128</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-18" tabindex="-1"><td>2026-11-18</td><td>6.7118</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-17" tabindex="-1"><td>2026-11-17</td><td>6.7132</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-16" tabindex="-1"><td>2026-11-16</td><td>6.7141</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-15" tabindex="-1"><td>2026-11-15</td><td>缺失</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-14" tabindex="-1"><td>2026-11-14</td><td>缺失</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-13" tabindex="-1"><td>2026-11-13</td><td>6.7152</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-12" tabindex="-1"><td>2026-11-12</td><td>6.7174</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-11" tabindex="-1"><td>2026-11-11</td><td>6.7191</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-10" tabindex="-1"><td>2026-11-10</td><td>6.7167</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-09" tabindex="-1"><td>2026-11-09</td><td>6.7188</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-08" tabindex="-1"><td>2026-11-08</td><td>缺失</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-07" tabindex="-1"><td>2026-11-07</td><td>缺失</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-06" tabindex="-1"><td>2026-11-06</td><td>6.7168</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-05" tabindex="-1"><td>2026-11-05</td><td>6.7156</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-04" tabindex="-1"><td>2026-11-04</td><td>6.718</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-03" tabindex="-1"><td>2026-11-03</td><td>6.715</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-02" tabindex="-1"><td>2026-11-02</td><td>6.7146</td></tr>
+<tr id="macro-exchange-midpoint-2026-11-01" tabindex="-1"><td>2026-11-01</td><td>缺失</td></tr>
+<tr id="macro-exchange-midpoint-2026-10-31" tabindex="-1"><td>2026-10-31</td><td>缺失</td></tr>
 <tr id="macro-exchange-midpoint-2026-10-30" tabindex="-1"><td>2026-10-30</td><td>6.7138</td></tr>
 <tr id="macro-exchange-midpoint-2026-10-29" tabindex="-1"><td>2026-10-29</td><td>6.7147</td></tr>
 <tr id="macro-exchange-midpoint-2026-10-28" tabindex="-1"><td>2026-10-28</td><td>6.7165</td></tr>

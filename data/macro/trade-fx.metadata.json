@@ -5,7 +5,7 @@
       "coverage_note": "查询1949年至当前期间的全部可用非缺失值；最早观测不等于官方统计创始日期；缺失不填零。",
       "refresh_ranges": [
         {
-          "end": "2026-11",
+          "end": "2026-12",
           "start": "1949-01"
         }
       ],
@@ -20,7 +20,7 @@
             }
           ],
           "dts": [
-            "194901MM-202611MM"
+            "194901MM-202612MM"
           ],
           "indicatorIds": [
             "9e38b39f55a7461ea195508c1bb7dbdc",
@@ -37,7 +37,7 @@
       "coverage_note": "查询1949年至当前期间的全部可用非缺失值；最早观测不等于官方统计创始日期；缺失不填零。",
       "refresh_ranges": [
         {
-          "end": "2026-11",
+          "end": "2026-12",
           "start": "1949-01"
         }
       ],
@@ -52,7 +52,7 @@
             }
           ],
           "dts": [
-            "194901MM-202611MM"
+            "194901MM-202612MM"
           ],
           "indicatorIds": [
             "9e38b39f55a7461ea195508c1bb7dbdc",
@@ -69,7 +69,7 @@
       "coverage_note": "查询1949年至当前期间的全部可用非缺失值；最早观测不等于官方统计创始日期；缺失不填零。",
       "refresh_ranges": [
         {
-          "end": "2026-11",
+          "end": "2026-12",
           "start": "1949-01"
         }
       ],
@@ -84,7 +84,7 @@
             }
           ],
           "dts": [
-            "194901MM-202611MM"
+            "194901MM-202612MM"
           ],
           "indicatorIds": [
             "9e38b39f55a7461ea195508c1bb7dbdc",
@@ -100,8 +100,8 @@
       "coverage": "官方历史查询起点2006-01-04；按月分页核对总条数，不填充非交易日；日常刷新最近三个日历月",
       "earliest_verified": "2006-01-04",
       "first_observation": "2006-01-04",
-      "last_observation": "2026-10-30",
-      "observation_count": 5060,
+      "last_observation": "2026-12-02",
+      "observation_count": 5083,
       "query_urls": [
         "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=2006-01-04&endDate=2006-01-31&currency=USD/CNY&pageNum=1&pageSize=30",
         "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=2006-02-01&endDate=2006-02-28&currency=USD/CNY&pageNum=1&pageSize=30",
@@ -353,11 +353,12 @@
         "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=2026-08-01&endDate=2026-08-31&currency=USD/CNY&pageNum=1&pageSize=30",
         "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=2026-09-01&endDate=2026-09-30&currency=USD/CNY&pageNum=1&pageSize=30",
         "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=2026-10-01&endDate=2026-10-31&currency=USD/CNY&pageNum=1&pageSize=30",
-        "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=2026-11-01&endDate=2026-11-01&currency=USD/CNY&pageNum=1&pageSize=30"
+        "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=2026-11-01&endDate=2026-11-30&currency=USD/CNY&pageNum=1&pageSize=30",
+        "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=2026-12-01&endDate=2026-12-02&currency=USD/CNY&pageNum=1&pageSize=30"
       ],
       "refresh_ranges": [
         {
-          "end": "2026-11-01",
+          "end": "2026-12-02",
           "start": "2006-01-04"
         }
       ],
@@ -366,24 +367,24 @@
   },
   "coverage": {
     "exports": {
-      "count": 377,
+      "count": 378,
       "first": "1995-01",
-      "last": "2026-09"
+      "last": "2026-10"
     },
     "imports": {
-      "count": 373,
+      "count": 374,
       "first": "1995-01",
-      "last": "2026-09"
+      "last": "2026-10"
     },
     "trade_balance": {
-      "count": 345,
+      "count": 346,
       "first": "1998-01",
-      "last": "2026-09"
+      "last": "2026-10"
     },
     "usdcny_mid": {
-      "count": 5060,
+      "count": 5083,
       "first": "2006-01-04",
-      "last": "2026-10-30"
+      "last": "2026-12-02"
     }
   },
   "history": {
@@ -392,7 +393,7 @@
       "coverage_note": "查询1949年至当前期间的全部可用非缺失值；最早观测不等于官方统计创始日期；缺失不填零。",
       "refresh_ranges": [
         {
-          "end": "2026-11",
+          "end": "2026-12",
           "start": "1949-01"
         }
       ],
@@ -407,7 +408,7 @@
             }
           ],
           "dts": [
-            "194901MM-202611MM"
+            "194901MM-202612MM"
           ],
           "indicatorIds": [
             "9e38b39f55a7461ea195508c1bb7dbdc",
@@ -424,7 +425,7 @@
       "coverage_note": "查询1949年至当前期间的全部可用非缺失值；最早观测不等于官方统计创始日期；缺失不填零。",
       "refresh_ranges": [
         {
-          "end": "2026-11",
+          "end": "2026-12",
           "start": "1949-01"
         }
       ],
@@ -439,7 +440,7 @@
             }
           ],
           "dts": [
-            "194901MM-202611MM"
+            "194901MM-202612MM"
           ],
           "indicatorIds": [
             "9e38b39f55a7461ea195508c1bb7dbdc",
@@ -456,7 +457,7 @@
       "coverage_note": "查询1949年至当前期间的全部可用非缺失值；最早观测不等于官方统计创始日期；缺失不填零。",
       "refresh_ranges": [
         {
-          "end": "2026-11",
+          "end": "2026-12",
           "start": "1949-01"
         }
       ],
@@ -471,7 +472,7 @@
             }
           ],
           "dts": [
-            "194901MM-202611MM"
+            "194901MM-202612MM"
           ],
           "indicatorIds": [
             "9e38b39f55a7461ea195508c1bb7dbdc",
@@ -487,8 +488,8 @@
       "coverage": "官方历史查询起点2006-01-04；按月分页核对总条数，不填充非交易日；日常刷新最近三个日历月",
       "earliest_verified": "2006-01-04",
       "first_observation": "2006-01-04",
-      "last_observation": "2026-10-30",
-      "observation_count": 5060,
+      "last_observation": "2026-12-02",
+      "observation_count": 5083,
       "query_urls": [
         "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=2006-01-04&endDate=2006-01-31&currency=USD/CNY&pageNum=1&pageSize=30",
         "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=2006-02-01&endDate=2006-02-28&currency=USD/CNY&pageNum=1&pageSize=30",
@@ -740,18 +741,19 @@
         "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=2026-08-01&endDate=2026-08-31&currency=USD/CNY&pageNum=1&pageSize=30",
         "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=2026-09-01&endDate=2026-09-30&currency=USD/CNY&pageNum=1&pageSize=30",
         "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=2026-10-01&endDate=2026-10-31&currency=USD/CNY&pageNum=1&pageSize=30",
-        "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=2026-11-01&endDate=2026-11-01&currency=USD/CNY&pageNum=1&pageSize=30"
+        "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=2026-11-01&endDate=2026-11-30&currency=USD/CNY&pageNum=1&pageSize=30",
+        "https://www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=2026-12-01&endDate=2026-12-02&currency=USD/CNY&pageNum=1&pageSize=30"
       ],
       "refresh_ranges": [
         {
-          "end": "2026-11-01",
+          "end": "2026-12-02",
           "start": "2006-01-04"
         }
       ],
       "source_page": "https://www.chinamoney.com.cn/chinese/bkccpr/"
     }
   },
-  "history_checked_at": "2026-11-01T03:19:43+00:00",
+  "history_checked_at": "2026-12-02T19:41:51+00:00",
   "reported_balance_differences": [
     {
       "calculated_balance": "-73.27837",
@@ -1033,7 +1035,7 @@
       "unit": "亿美元"
     }
   ],
-  "retrieved_at": "2026-11-01T03:19:43+00:00",
+  "retrieved_at": "2026-12-02T19:41:51+00:00",
   "schema_version": 2,
   "series": {
     "exports": {
