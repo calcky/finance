@@ -1,27 +1,27 @@
 {
   "activity": {
     "error": "",
-    "snapshot_at": "2026-12-02T19:41:51+00:00",
+    "snapshot_at": "2026-12-08T10:26:52+00:00",
     "state": "ok",
-    "state_since": "2026-12-02T19:41:56+00:00"
+    "state_since": "2026-12-08T10:26:56+00:00"
   },
   "credit-structure": {
-    "error": "macro_tsf_components: HTTPError: HTTP Error 404: Not Found [source: https://www.pbc.gov.cn/eportal/fileDir/defaultCurSite/resource/cms/2015/07/2014s18.htm]; macro_loan_history: HTTPError: HTTP Error 404: Not Found [source: https://www.pbc.gov.cn/eportal/fileDir/defaultCurSite/resource/cms/2015/07/2007S03a.htm]",
+    "error": "macro_loan_history: HTTPError: HTTP Error 404: Not Found [source: https://www.pbc.gov.cn/eportal/fileDir/defaultCurSite/resource/cms/2015/07/2007S03a.htm]",
     "snapshot_at": "2026-10-02T13:43:15+00:00",
     "state": "failed",
-    "state_since": "2026-11-01T03:19:47+00:00"
+    "state_since": "2026-12-08T10:26:56+00:00"
   },
   "employment-income": {
     "error": "",
-    "snapshot_at": "2026-12-02T19:41:51+00:00",
+    "snapshot_at": "2026-12-08T10:26:52+00:00",
     "state": "ok",
-    "state_since": "2026-12-02T19:41:56+00:00"
+    "state_since": "2026-12-08T10:26:56+00:00"
   },
   "fiscal": {
-    "error": "macro_fiscal: RuntimeError: Fiscal source unavailable: https://yss.mof.gov.cn/zhuantilanmu/dfzgl/sjtj/202501/t20250124_3955049.htm <- HTTPError: HTTP Error 502: Bad Gateway [source: https://yss.mof.gov.cn/zhuantilanmu/dfzgl/sjtj/202501/t20250124_3955049.htm]",
+    "error": "macro_fiscal: RuntimeError: Fiscal source unavailable: https://yss.mof.gov.cn/zhuantilanmu/dfzgl/sjtj/202405/t20240531_3936271.htm <- HTTPError: HTTP Error 502: Bad Gateway [source: https://yss.mof.gov.cn/zhuantilanmu/dfzgl/sjtj/202405/t20240531_3936271.htm]",
     "snapshot_at": "2026-10-02T15:57:34+00:00",
     "state": "failed",
-    "state_since": "2026-12-02T19:41:56+00:00"
+    "state_since": "2026-12-08T10:26:56+00:00"
   },
   "gdp": {
     "error": "",
@@ -31,9 +31,9 @@
   },
   "housing-prices": {
     "error": "",
-    "snapshot_at": "2026-12-02T19:41:49+00:00",
+    "snapshot_at": "2026-12-08T10:26:51+00:00",
     "state": "ok",
-    "state_since": "2026-12-02T19:41:56+00:00"
+    "state_since": "2026-12-08T10:26:56+00:00"
   },
   "housing-wealth": {
     "error": "macro_housing_wealth: ValueError: WID housing definition missing/changed",
@@ -49,27 +49,27 @@
   },
   "population": {
     "error": "",
-    "snapshot_at": "2026-12-02T19:41:49+00:00",
+    "snapshot_at": "2026-12-08T10:26:50+00:00",
     "state": "ok",
-    "state_since": "2026-12-02T19:41:56+00:00"
+    "state_since": "2026-12-08T10:26:56+00:00"
   },
   "prices": {
     "error": "",
-    "snapshot_at": "2026-12-02T19:41:51+00:00",
+    "snapshot_at": "2026-12-08T10:26:52+00:00",
     "state": "ok",
-    "state_since": "2026-12-02T19:41:56+00:00"
+    "state_since": "2026-12-08T10:26:56+00:00"
   },
   "property": {
     "error": "",
-    "snapshot_at": "2026-12-02T19:41:50+00:00",
+    "snapshot_at": "2026-12-08T10:26:51+00:00",
     "state": "ok",
-    "state_since": "2026-12-02T19:41:56+00:00"
+    "state_since": "2026-12-08T10:26:56+00:00"
   },
   "quarterly-gdp": {
     "error": "",
-    "snapshot_at": "2026-12-02T19:41:50+00:00",
+    "snapshot_at": "2026-12-08T10:26:52+00:00",
     "state": "ok",
-    "state_since": "2026-12-02T19:41:56+00:00"
+    "state_since": "2026-12-08T10:26:56+00:00"
   },
   "rates": {
     "error": "macro_repo_history: ValueError: PBC requested window incomplete: 1 failed announcements; consult progress metadata",
@@ -85,14 +85,14 @@
   },
   "trade-fx": {
     "error": "",
-    "snapshot_at": "2026-12-02T19:41:51+00:00",
+    "snapshot_at": "2026-12-08T10:26:52+00:00",
     "state": "ok",
-    "state_since": "2026-12-02T19:41:56+00:00"
+    "state_since": "2026-12-08T10:26:56+00:00"
   },
   "us-rates": {
     "error": "",
-    "snapshot_at": "2026-12-02T19:41:54+00:00",
+    "snapshot_at": "2026-12-08T10:26:55+00:00",
     "state": "ok",
-    "state_since": "2026-12-02T19:41:56+00:00"
+    "state_since": "2026-12-08T10:26:56+00:00"
   }
 }
