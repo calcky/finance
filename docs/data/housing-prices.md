@@ -5,7 +5,7 @@
 
 房价不存在一个可以代表所有房屋的单一数字。全国新建住宅成交均价用元/平方米，BIS70城代表序列用指数，上海新房与二手房用同比、环比；不混成一条曲线。真实口径转换分段保留，旧数据仍在图表或补充明细中。
 
-本页快照获取时间：**2026-12-08T10:26:51+00:00**。这是获取时间，不是所有数据的发布日期。每日检查上游；最新统计期以每个指标为准。
+本页快照获取时间：**2026-12-09T09:26:42+00:00**。这是获取时间，不是所有数据的发布日期。每日检查上游；最新统计期以每个指标为准。
 
 [CSV 下载](https://raw.githubusercontent.com/calcky/finance/main/data/macro/housing-prices.csv) · [来源与采集参数](https://github.com/calcky/finance/blob/main/data/macro/housing-prices.metadata.json) · [最近同步状态](https://github.com/calcky/finance/actions/workflows/update-gdp.yml)
 
