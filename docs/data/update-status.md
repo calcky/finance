@@ -11,28 +11,37 @@
 
 | 专题 | 同步状态 | 快照获取 | 状态变更 |
 |---|---|---|---|
-| [GDP 历史数据](gdp.md) | 通过 | 2026-12-02<br>17:28:04 | 2026-12-02<br>19:41:56 |
-| [中国人口、生育与家庭](population.md) | 通过 | 2026-12-09<br>09:26:41 | 2026-12-09<br>09:26:46 |
-| [上海人口与生育](shanghai-population.md) | 失败，保留快照 | 2026-10-02<br>15:21:38 | 2026-12-02<br>19:41:56 |
-| [中国与上海房价](housing-prices.md) | 通过 | 2026-12-09<br>09:26:42 | 2026-12-09<br>09:26:46 |
+| [GDP 历史数据](gdp.md) | 失败，保留快照 | 2026-12-02<br>17:28:04 | 2026-12-15<br>18:23:29 |
+| [中国人口、生育与家庭](population.md) | 通过 | 2026-12-15<br>18:23:23 | 2026-12-15<br>18:23:29 |
+| [上海人口与生育](shanghai-population.md) | 失败，保留快照 | 2026-10-02<br>15:21:38 | 2026-12-15<br>18:23:29 |
+| [中国与上海房价](housing-prices.md) | 通过 | 2026-12-15<br>18:23:24 | 2026-12-15<br>18:23:29 |
 | [中国住宅资产总值：研究估算](housing-wealth.md) | 失败，保留快照 | 2026-10-02<br>15:21:39 | 2026-11-01<br>03:19:47 |
-| [房地产：销售、资金与建设](property.md) | 通过 | 2026-12-09<br>09:26:42 | 2026-12-09<br>09:26:46 |
-| [社融与信贷结构](credit-structure.md) | 失败，保留快照 | 2026-10-02<br>13:43:15 | 2026-12-08<br>10:26:56 |
-| [中国季度 GDP](quarterly-gdp.md) | 通过 | 2026-12-09<br>09:26:42 | 2026-12-09<br>09:26:46 |
-| [物价与通胀](prices.md) | 通过 | 2026-12-09<br>09:26:43 | 2026-12-09<br>09:26:46 |
+| [房地产：销售、资金与建设](property.md) | 通过 | 2026-12-15<br>18:23:25 | 2026-12-15<br>18:23:29 |
+| [社融与信贷结构](credit-structure.md) | 失败，保留快照 | 2026-10-02<br>13:43:15 | 2026-12-15<br>18:23:29 |
+| [中国季度 GDP](quarterly-gdp.md) | 通过 | 2026-12-15<br>18:23:25 | 2026-12-15<br>18:23:29 |
+| [物价与通胀](prices.md) | 通过 | 2026-12-15<br>18:23:25 | 2026-12-15<br>18:23:29 |
 | [货币与社会融资](money-credit.md) | 失败，保留快照 | 2026-10-10<br>01:58:29 | 2026-11-01<br>03:19:47 |
 | [利率与融资成本](rates.md) | 失败，保留快照 | 2026-11-01<br>03:19:42 | 2026-12-02<br>19:41:56 |
-| [景气、生产、消费与投资](activity.md) | 通过 | 2026-12-09<br>09:26:43 | 2026-12-09<br>09:26:46 |
-| [就业与居民收入](employment-income.md) | 通过 | 2026-12-09<br>09:26:43 | 2026-12-09<br>09:26:46 |
-| [进出口与人民币汇率](trade-fx.md) | 通过 | 2026-12-09<br>09:26:43 | 2026-12-09<br>09:26:46 |
-| [财政政策与政府债务](fiscal.md) | 失败，保留快照 | 2026-10-02<br>15:57:34 | 2026-12-09<br>09:26:46 |
-| [美联储与美国利率](us-rates.md) | 通过 | 2026-12-09<br>09:26:45 | 2026-12-09<br>09:26:46 |
+| [景气、生产、消费与投资](activity.md) | 通过 | 2026-12-15<br>18:23:26 | 2026-12-15<br>18:23:29 |
+| [就业与居民收入](employment-income.md) | 通过 | 2026-12-15<br>18:23:26 | 2026-12-15<br>18:23:29 |
+| [进出口与人民币汇率](trade-fx.md) | 通过 | 2026-12-15<br>18:23:26 | 2026-12-15<br>18:23:29 |
+| [财政政策与政府债务](fiscal.md) | 失败，保留快照 | 2026-10-02<br>15:57:34 | 2026-12-15<br>18:23:29 |
+| [美联储与美国利率](us-rates.md) | 通过 | 2026-12-15<br>18:23:28 | 2026-12-15<br>18:23:29 |
 
 ## 未解决的同步失败
 
+### GDP 历史数据
+
+<pre>           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py&quot;, line 1116, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+Source: GET https://api.worldbank.org/v2/country/CHN/indicator/NY.GDP.MKTP.CN?source=2&amp;format=json&amp;per_page=20000</pre>
+
 ### 上海人口与生育
 
-<pre>macro_shanghai: URLError: &lt;urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)&gt; [source: https://wsjkw.sh.gov.cn/tjsj2/index.html]</pre>
+<pre>macro_shanghai: RemoteDisconnected: Remote end closed connection without response [source: https://wsjkw.sh.gov.cn/tjsj2/index.html]</pre>
 
 ### 中国住宅资产总值：研究估算
 
@@ -40,7 +49,7 @@
 
 ### 社融与信贷结构
 
-<pre>macro_loan_history: HTTPError: HTTP Error 404: Not Found [source: https://www.pbc.gov.cn/eportal/fileDir/defaultCurSite/resource/cms/2015/07/2007S03a.htm]</pre>
+<pre>macro_tsf_components: HTTPError: HTTP Error 404: Not Found [source: https://www.pbc.gov.cn/eportal/fileDir/defaultCurSite/resource/cms/2015/07/2012s18.htm]; macro_loan_history: HTTPError: HTTP Error 404: Not Found [source: https://www.pbc.gov.cn/eportal/fileDir/defaultCurSite/resource/cms/2015/07/2007S03a.htm]</pre>
 
 ### 货币与社会融资
 
@@ -52,7 +61,7 @@
 
 ### 财政政策与政府债务
 
-<pre>macro_fiscal: RuntimeError: Fiscal source unavailable: https://gks.mof.gov.cn/tongjishuju/202603/t20260319_3985695.htm &lt;- HTTPError: HTTP Error 502: Bad Gateway [source: https://gks.mof.gov.cn/tongjishuju/202603/t20260319_3985695.htm]</pre>
+<pre>macro_fiscal: RuntimeError: Fiscal source unavailable: https://gks.mof.gov.cn/tongjishuju/201206/t20120611_658585.htm &lt;- HTTPError: HTTP Error 502: Bad Gateway [source: https://gks.mof.gov.cn/tongjishuju/201206/t20120611_658585.htm]</pre>
 
 
 各专题独立更新；同一专题必须完成全部来源与数据校验后才替换 CSV、元数据和图表。共享来源失败时，依赖它的多个专题都会保留原快照。部分成功不会让整次运行显示成功。
